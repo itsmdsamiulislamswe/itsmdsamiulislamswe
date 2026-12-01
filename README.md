@@ -215,22 +215,6 @@
 
 
 
-<!-- <p align="center">
-    <a href="https://github.com/itsmdsamiulislamswe" target="_blank">
-        <img src="https://img.shields.io/badge/Random_Deep_Query-Explore_More-22c55e?style=for-the-badge&logo=github&logoColor=22c55e&labelColor=0d1117&color=0d1117" alt="Random Deep Query">
-    </a>
-</p> -->
-
-
-
-<!-- <p align="center">
-    <a href="https://github.com/itsmdsamiulislamswe" target="_blank">
-        <img src="https://img.shields.io/badge/Random_Deep_Query-Explore_More-38bdf8?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=0d1117&color=0d1117" alt="Random Deep Query">
-    </a>
-</p> -->
-
-
-
 <h1 align="center">🐍 My GitHub Contributions as Snake Game</h1>
 <p align="center">
   <img src="https://raw.githubusercontent.com/itsmdsamiulislamswe/itsmdsamiulislamswe/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake Animation" />
