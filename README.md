@@ -138,19 +138,19 @@
 
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
 </p>
 
 
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Streak" />
 </p>
 
 
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Activity Chart" />
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Activity Chart" />
 </p>
 
 
@@ -162,7 +162,7 @@
 
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsmdsamiulislamswe&theme=gotham&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Most Used Languages" />
 </p>
 
 
