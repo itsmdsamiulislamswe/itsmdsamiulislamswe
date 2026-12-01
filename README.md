@@ -129,20 +129,38 @@
 
 
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&bg_color=0d1117&title_color=22c55e&text_color=d1d5db&icon_color=22c55e&ring_color=22c55e" alt="GitHub Stats" />
-</p>
+</p> -->
 
 
 
 <p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8&ring_color=38bdf8" alt="GitHub Stats" />
+</p>
+
+
+
+<!-- <p align="center">
   <img src="https://streak-stats.demolab.com/?user=itsmdsamiulislamswe&theme=gotham&hide_border=true&background=0d1117&ring=22c55e&fire=22c55e&currStreakLabel=22c55e&sideNums=d1d5db&currStreakNum=d1d5db&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" />
-</p>
+</p> -->
 
 
 
 <p align="center">
+  <img src="https://streak-stats.demolab.com/?user=itsmdsamiulislamswe&theme=gotham&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideNums=d1d5db&currStreakNum=d1d5db&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" />
+</p>
+
+
+
+<!-- <p align="center">
   <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&layout=compact&bg_color=0d1117&title_color=22c55e&text_color=a3b2c2&icon_color=22c55e" alt="Activity Chart" />
+</p> -->
+
+
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8" alt="Activity Chart" />
 </p>
 
 
@@ -153,23 +171,38 @@
 
 
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=false&layout=compact&bg_color=0d1117&title_color=22c55e&text_color=d1d5db&icon_color=22c55e" alt="Most Used Languages" />
+</p> -->
+
+
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=false&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8" alt="Most Used Languages" />
 </p>
 
 
 
-<!-- <h1 align="center">📈 GitHub Activity Graph</h1> --> <!-- 01 GitHub activity graph -->
+<!-- <h1 align="center">📈 GitHub Activity Graph</h1> -->
 <!-- <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=itsmdsamiulislamswe&theme=gotham&area=true&hide_border=true&radius=16" alt="GitHub activity graph"/>
 </p> -->
 
 
 
-<h1 align="center">📈 GitHub Activity Graph</h1> <!-- 02 GitHub activity graph -->
+<!-- <h1 align="center">📈 GitHub Activity Graph</h1> --> <!-- 02 GitHub activity graph -->
+<!-- <p align="center">
+    <a href="https://github.com/ashutosh00710/github-readme-activity-graph" target="_blank">
+        <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itsmdsamiulislamswe&theme=github-compact&bg_color=0d1117&title_color=a3b2c2&color=8b949e&line=22c55e&point=d1d5db&area_color=166534&border_color=0d1117&area=true&days=30&hide_title=true" alt="GitHub activity graph">
+    </a>
+</p> -->
+
+
+
+<h1 align="center">📈 GitHub Activity Graph</h1>
 <p align="center">
     <a href="https://github.com/ashutosh00710/github-readme-activity-graph" target="_blank">
-        <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itsmdsamiulislamswe&theme=github-compact&bg_color=0d1117&title_color=a3b2c2&color=8b949e&line=22c55e&point=d1d5db&area_color=166534&border_color=0d1117&area=true&days=30&hide_title=true)](https://github.com/ashutosh00710/github-readme-activity-graph" alt="GitHub activity graph">
+        <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itsmdsamiulislamswe&theme=github-compact&bg_color=0d1117&title_color=38bdf8&color=8b949e&line=38bdf8&point=d1d5db&area_color=0369a1&border_color=0d1117&area=true&days=30&hide_title=true" alt="GitHub activity graph">
     </a>
 </p>
 
@@ -179,6 +212,22 @@
 <p align="center">
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote">
 </p>
+
+
+
+<p align="center">
+    <a href="https://github.com/itsmdsamiulislamswe" target="_blank">
+        <img src="https://img.shields.io/badge/Random_Deep_Query-Explore_More-22c55e?style=for-the-badge&logo=github&logoColor=22c55e&labelColor=0d1117&color=0d1117" alt="Random Deep Query">
+    </a>
+</p>
+
+
+
+<!-- <p align="center">
+    <a href="https://github.com/itsmdsamiulislamswe" target="_blank">
+        <img src="https://img.shields.io/badge/Random_Deep_Query-Explore_More-38bdf8?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=0d1117&color=0d1117" alt="Random Deep Query">
+    </a>
+</p> -->
 
 
 
