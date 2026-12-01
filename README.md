@@ -223,11 +223,11 @@
 
 
 
-<p align="center">
+<!-- <p align="center">
     <a href="https://github.com/itsmdsamiulislamswe" target="_blank">
         <img src="https://img.shields.io/badge/Random_Deep_Query-Explore_More-38bdf8?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=0d1117&color=0d1117" alt="Random Deep Query">
     </a>
-</p>
+</p> -->
 
 
 
