@@ -1,6 +1,6 @@
-<p align="center">
+<!-- <p align="center">
   <img src="./assets/banner/github-banner.png" alt="MD Samiul Islam GitHub Banner" width="100%" />
-</p>
+</p> -->
 
 
 <!-- <img src="https://komarev.com/ghpvc/?username=itsmdsamiulislamswe&color=brightgreen&style=flat" alt="Profile Views" />
