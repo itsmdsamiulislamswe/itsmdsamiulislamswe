@@ -162,15 +162,15 @@
 
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsmdsamiulislamswe&theme=gotham&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most Used Languages" />
 </p>
 
 
 
-<!-- <h1 align="center">📈 GitHub Activity Graph</h1>
+<h1 align="center">📈 GitHub Activity Graph</h1>
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=itsmdsamiulislamswe&theme=gotham&area=true&hide_border=true&radius=16" alt="Activity Graph"/>
-</p> -->
+</p>
 
 
 
