@@ -130,19 +130,19 @@
 
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&bg_color=0d1117&title_color=22c55e&text_color=d1d5db&icon_color=22c55e&ring_color=22c55e" alt="GitHub Stats" />
 </p>
 
 
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=itsmdsamiulislamswe&theme=gotham&hide_border=true&background=0d1117&ring=22c55e&fire=22c55e&currStreakLabel=22c55e&sideNums=d1d5db&currStreakNum=d1d5db&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" />
 </p>
 
 
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Activity Chart" />
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&layout=compact&bg_color=0d1117&title_color=22c55e&text_color=a3b2c2&icon_color=22c55e" alt="Activity Chart" />
 </p>
 
 
@@ -154,7 +154,7 @@
 
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=false&layout=compact&bg_color=0d1117&title_color=22c55e&text_color=d1d5db&icon_color=22c55e" alt="Most Used Languages" />
 </p>
 
 
@@ -166,7 +166,7 @@
 
 
 
-<h1 align="center">📈 GitHub Activity Graph</h1> <!-- 01 GitHub activity graph -->
+<h1 align="center">📈 GitHub Activity Graph</h1> <!-- 02 GitHub activity graph -->
 <p align="center">
     <a href="https://github.com/ashutosh00710/github-readme-activity-graph" target="_blank">
         <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itsmdsamiulislamswe&theme=github-compact&bg_color=0d1117&title_color=a3b2c2&color=8b949e&line=22c55e&point=d1d5db&area_color=166534&border_color=0d1117&area=true&days=30&hide_title=true)](https://github.com/ashutosh00710/github-readme-activity-graph" alt="GitHub activity graph">
