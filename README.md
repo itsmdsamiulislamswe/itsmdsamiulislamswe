@@ -181,10 +181,10 @@
 
 
 
-<!-- <h1 align="center">✍️ Random Dev Quote</h1>
+<h1 align="center">✍️ Random Dev Quote</h1>
 <p align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote">
-</p> -->
+<img src="https://komarev.com/ghpvc/?username=itsmdsamiulislamswe&icon=0&color=0" alt="Random Dev Quote">
+</p>
 
 
 
