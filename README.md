@@ -4,8 +4,8 @@
 
 
 
-
 <h1 align="center">👨‍💻 About Me</h1>
+
 
 
 <p align="center">😄 Pronouns: He/Him</p>
@@ -14,7 +14,6 @@
 <p align="center">🛠️ Skills: JavaScript, Git/GitHub & CLI Automation</p>
 <p align="center">🔭 I’m currently working on Full-Stack Web Applications</p>
 <p align="center">💻 Full-Stack Web Developer | Crafting scalable & modern web applications.</p>
-
 <p align="center">⚡ Fun fact: Love building automated tools & solving complex dev challenges!</p>
 <!-- <p align="center">📫 How to reach me: md.samiulislam.swe@gmail.com</p> -->
 
@@ -118,7 +117,6 @@
 
 
 
-
 <!-- ## 🏆 GitHub Trophies
 <h1 align="center">🏆 GitHub Trophies</h1>
 <p align="center">
@@ -168,16 +166,16 @@
 
 
 
-<h1 align="center">🐍 My GitHub Contributions as Snake Game</h1>
+<h1 align="center">✍️ Random Dev Quote</h1>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/itsmdsamiulislamswe/itsmdsamiulislamswe/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake Animation" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote">
 </p>
 
 
 
-<h1 align="center">✍️ Random Dev Quote</h1>
+<h1 align="center">🐍 My GitHub Contributions as Snake Game</h1>
 <p align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote">
+  <img src="https://raw.githubusercontent.com/itsmdsamiulislamswe/itsmdsamiulislamswe/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake Animation" />
 </p>
 
 
@@ -190,14 +188,10 @@
 
 
 
-
-
-
 <!-- git rm -r --cached .
 git add .
 git commit -m "Rename files and folders"
 git push origin main -->
-
 
 
 
