@@ -169,7 +169,7 @@
 <h1 align="center">📈 GitHub Activity Graph</h1> <!-- 01 GitHub activity graph -->
 <p align="center">
     <a href="https://github.com/ashutosh00710/github-readme-activity-graph" target="_blank">
-        <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itsmdsamiulislamswe&theme=gotham&bg_color=0a1210&title_color=18a57a&color=a3c4bc&line=18a57a&point=e2f1ed&area_color=18a57a&border_color=172a25&area=true&days=30&hide_title=true" alt="GitHub activity graph">
+        <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itsmdsamiulislamswe&theme=github-compact&bg_color=0d1117&title_color=a3b2c2&color=8b949e&line=22c55e&point=d1d5db&area_color=166534&border_color=0d1117&area=true&days=30&hide_title=true)](https://github.com/ashutosh00710/github-readme-activity-graph" alt="GitHub activity graph">
     </a>
 </p>
 
