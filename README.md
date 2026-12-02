@@ -130,13 +130,13 @@
 
 
 <!-- <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&bg_color=0d1117&title_color=22c55e&text_color=d1d5db&icon_color=22c55e&ring_color=22c55e" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=22c55e&text_color=d1d5db&icon_color=22c55e&ring_color=22c55e" alt="GitHub Stats" />
 </p> -->
 
 
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8&ring_color=38bdf8" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8&ring_color=38bdf8" alt="GitHub Stats" />
 </p>
 
 
@@ -154,13 +154,13 @@
 
 
 <!-- <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&layout=compact&bg_color=0d1117&title_color=22c55e&text_color=a3b2c2&icon_color=22c55e" alt="Activity Chart" />
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0d1117&title_color=22c55e&text_color=a3b2c2&icon_color=22c55e" alt="Activity Chart" />
 </p> -->
 
 
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=false&count_private=false&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8" alt="Activity Chart" />
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8" alt="Activity Chart" />
 </p>
 
 
@@ -178,7 +178,7 @@
 
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=false&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8" alt="Most Used Languages" />
 </p>
 
 
