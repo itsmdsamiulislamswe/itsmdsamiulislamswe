@@ -165,18 +165,6 @@
 
 
 
-<!-- <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Activity Chart" />
-</p> -->
-
-
-
-<!-- <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=false&layout=compact&bg_color=0d1117&title_color=22c55e&text_color=d1d5db&icon_color=22c55e" alt="Most Used Languages" />
-</p> -->
-
-
-
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8" alt="Most Used Languages" />
 </p>
