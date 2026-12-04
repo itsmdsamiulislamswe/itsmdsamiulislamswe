@@ -47,9 +47,9 @@
 <p align="center">
   <b>⚙️ Backend Technologies</b><br><br>
   <!-- <img src="https://skillicons.dev/icons?theme=dark&i=nodejs,express,next" alt="Backend Technologies" /> -->
-  <img src="./assets/backend-technologies-png/node.js-icon-96.png" width="50" height="50" alt="Backend Technologies" />
-  <img src="./assets/backend-technologies-png/express.js-icon-96.png" width="50" height="50" alt="Backend Technologies" />
-  <img src="./assets/backend-technologies-png/next.js-icon-96.png" width="50" height="50" alt="Backend Technologies" />
+  <img src="./assets/backend-technologies/node.js-icon-96.png" width="50" height="50" alt="Backend Technologies" />
+  <img src="./assets/backend-technologies/express.js-icon-96.png" width="50" height="50" alt="Backend Technologies" />
+  <img src="./assets/backend-technologies/next.js-icon-96.png" width="50" height="50" alt="Backend Technologies" />
 </p>
 
 
