@@ -173,13 +173,6 @@
 
 <!-- <h1 align="center">📈 GitHub Activity Graph</h1> -->
 <!-- <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=itsmdsamiulislamswe&theme=gotham&area=true&hide_border=true&radius=16" alt="GitHub activity graph"/>
-</p> -->
-
-
-
-<!-- <h1 align="center">📈 GitHub Activity Graph</h1> --> <!-- 02 GitHub activity graph -->
-<!-- <p align="center">
     <a href="https://github.com/ashutosh00710/github-readme-activity-graph" target="_blank">
         <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itsmdsamiulislamswe&theme=github-compact&bg_color=0d1117&title_color=a3b2c2&color=8b949e&line=22c55e&point=d1d5db&area_color=166534&border_color=0d1117&area=true&days=30&hide_title=true" alt="GitHub activity graph">
     </a>
