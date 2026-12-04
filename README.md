@@ -59,7 +59,7 @@
   <!-- <img src="https://skillicons.dev/icons?theme=dark&i=mongodb,mysql,aws,azure" alt="Databases & Cloud" /> -->
   <img src="./assets/dtabases-&-cloud/mongodb-icon-96.png" width="50" height="50" alt="Databases & Cloud" />
   <img src="./assets/dtabases-&-cloud/mysql-icon-96.png" width="50" height="50" alt="Databases & Cloud" />
-  <img src="./assets/dtabases-&-cloud/aws-icon-96.png" width="50" height="50" alt="Databases & Cloud" />
+  <img src="./assets/dtabases-&-cloud/aws-icon.svg" width="50" height="50" alt="Databases & Cloud" />
   <img src="./assets/dtabases-&-cloud/azure-icon-96.png" width="50" height="50" alt="Databases & Cloud" />
 </p>
 
