@@ -190,7 +190,7 @@
 
 
 <!-- LINUS_QUOTE_START -->
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&backgroundColor=0d1117&quoteColor=38bdf8&authorColor=38bdf8&symbolColor=38bdf8&quote=A%20computer%20is%20like%20air%20conditioning%20-%20it%20becomes%20useless%20when%20you%20open%20Windows.&author=Linus%20Torvalds)
+[https://quotes-github-readme.vercel.app/api?type=horizontal&backgroundColor=0d1117&quoteColor=38bdf8&authorColor=38bdf8&symbolColor=38bdf8&quote=A%20computer%20is%20like%20air%20conditioning%20-%20it%20becomes%20useless%20when%20you%20open%20Windows.&author=Linus%20Torvalds]
 <!-- LINUS_QUOTE_END -->
 
 
