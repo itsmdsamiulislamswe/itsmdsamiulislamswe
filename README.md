@@ -191,7 +191,7 @@
 
 <h1 align="center">✍️ Random Dev Quote</h1>
 <p align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&backgroundColor=0d1117&quoteColor=38bdf8&authorColor=38bdf8&symbolColor=38bdf8" alt="Random Dev Quote">
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&backgroundColor=0d1117&quoteColor=38bdf8&authorColor=38bdf8&symbolColor=38bdf8&quote=Talk%20is%20cheap.%20Show%20me%20the%20code.&author=Linus%20Torvalds" alt="Random Dev Quote">
 </p>
 
 
