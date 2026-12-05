@@ -1,0 +1,63 @@
+name: Daily Linus Torvalds Quote
+
+on:
+  schedule:
+    - cron: '0 1 * * *'   # I will set a new quote every day at 12:00 AM (UTC).
+  workflow_dispatch:                    
+
+permissions:
+  contents: write
+
+jobs:
+  update-quote:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update Linus Torvalds quote in README
+        run: |
+          python3 - << 'EOF'
+          import datetime, re, urllib.parse
+
+          quotes = [
+              "Talk is cheap. Show me the code.",
+              "Bad programmers worry about the code. Good programmers worry about data structures and their relationships.",
+              "Most good programmers do programming not because they expect to get paid or get adulation by the public, but because it is fun to program.",
+              "A computer is like air conditioning - it becomes useless when you open Windows."
+          ]
+
+          day_index = datetime.datetime.utcnow().timetuple().tm_yday % len(quotes)
+          selected = quotes[day_index]
+
+          encoded_quote = urllib.parse.quote(selected)
+          encoded_author = urllib.parse.quote("Linus Torvalds")
+
+          url = (
+              f"https://quotes-github-readme.vercel.app/api"
+              f"?type=horizontal&backgroundColor=0d1117&quoteColor=38bdf8"
+              f"&authorColor=38bdf8&symbolColor=38bdf8"
+              f"&quote={encoded_quote}&author={encoded_author}"
+          )
+          new_block = f"<!-- LINUS_QUOTE_START -->\n[{url}]\n<!-- LINUS_QUOTE_END -->"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          updated = re.sub(
+              r"<!-- LINUS_QUOTE_START -->.*?<!-- LINUS_QUOTE_END -->",
+              new_block,
+              content,
+              flags=re.DOTALL
+          )
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
+          EOF
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet || (git commit -m "Update daily Linus Torvalds quote" && git push)
