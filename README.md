@@ -212,6 +212,13 @@
 
 
 
+<h1 align="center">🐍 My GitHub Contributions as Snake Game</h1>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/itsmdsamiulislamswe/itsmdsamiulislamswe/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake Animation" />
+</p>
+
+
+
 <!-- git rm -r --cached .
 git add .
 git commit -m "Rename files and folders"
