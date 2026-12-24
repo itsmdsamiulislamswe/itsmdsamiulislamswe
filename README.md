@@ -136,7 +136,7 @@
 
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8&ring_color=38bdf8" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=itsmdsamiulislamswe&show_icons=true&bg_color=0d1117&title_color=38bdf8&text_color=e6edf3&icon_color=38bdf8&ring_color=38bdf8&hide_border=true" alt="GitHub Stats" />
 </p>
 
 
@@ -160,13 +160,13 @@
 
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8" alt="Activity Chart" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&bg_color=0d1117&title_color=38bdf8&text_color=e6edf3&icon_color=38bdf8&hide_border=true" alt="Activity Chart" />
 </p>
 
 
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=itsmdsamiulislamswe&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=d1d5db&icon_color=38bdf8" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsmdsamiulislamswe&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=e6edf3&hide_border=true" alt="Most Used Languages" />
 </p>
 
 
