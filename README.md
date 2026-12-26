@@ -159,9 +159,9 @@
 
 
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=itsmdsamiulislamswe&repo=itsmdsamiulislamswe&bg_color=0d1117&title_color=38bdf8&text_color=e6edf3&icon_color=38bdf8&hide_border=true" alt="Activity Chart" />
-</p>
+</p> -->
 
 
 
